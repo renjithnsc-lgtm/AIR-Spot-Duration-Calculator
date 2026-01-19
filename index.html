@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numeric Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="header-credits">Developed by Team AIR Duty officer</div>
+        <!-- Top Dashboard -->
+        <div class="top-dashboard">
+            <h1>Summary Dashboard</h1>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="totalSpot">Total duration of spot</label>
+                    <input type="text" id="totalSpot" placeholder="Enter duration...">
+                    <div id="warningMsgTotalSpot" class="warning-msg">Invalid input!</div>
+                </div>
+                <div class="input-group">
+                    <label for="totalCSUSpot">Total duration of CSU spot</label>
+                    <input type="text" id="totalCSUSpot" placeholder="Enter duration...">
+                    <div id="warningMsgTotalCSUSpot" class="warning-msg">Invalid input!</div>
+                </div>
+                <div class="input-group">
+                    <label for="totalLocalSpot">Total duration of local spot</label>
+                    <input type="text" id="totalLocalSpot" placeholder="Enter duration...">
+                    <div id="warningMsgTotalLocalSpot" class="warning-msg">Invalid input!</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-wrapper">
+            <!-- Left Panel: Spot Calculator -->
+            <div class="panel left-panel">
+                <h1>Spot Calculator</h1>
+                <p class="subtitle">Developed by Team Duty Officer</p>
+
+                <div class="input-group">
+                    <label for="numberInput">Enter Number</label>
+                    <input type="text" id="numberInput" placeholder="Enter digits..." autocomplete="off">
+                    <div id="warningMsg" class="warning-msg">Invalid input!</div>
+                </div>
+
+                <button id="calculateBtn">Calculate</button>
+
+                <div class="result-group">
+                    <div class="result-item">
+                        <span>Min. </span>
+                        <span id="quotientLabel" class="result-value">0</span>
+                    </div>
+                    <div class="result-item">
+                        <span>Sec. </span>
+                        <span id="remainderLabel" class="result-value">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel: New Program Calculator -->
+            <div class="panel right-panel">
+                <h1>Sponsored Program</h1>
+                <p class="subtitle">Duration of Sponsored program</p>
+
+                <div class="input-group">
+                    <label for="programDurationInput">Enter the total duration of sponsored programme</label>
+                    <input type="text" id="programDurationInput" placeholder="Enter duration..." autocomplete="off">
+                    <div id="warningMsgRight" class="warning-msg">Invalid input!</div>
+                </div>
+
+                <button id="calculateBtnRight">Calculate</button>
+
+                <div class="result-group">
+                    <div class="result-item">
+                        <span>Result: </span>
+                        <span id="programResultLabel" class="result-value">0</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Third Panel: Sponsored Program 2 -->
+            <div class="panel right-panel-2">
+                <h1>Sponsorship Program</h1>
+                <p class="subtitle">Duration of Sponsorship Program</p>
+
+                <div class="input-group">
+                    <label for="sponsoredDurationInput2">Enter the total duration of sponsored programme</label>
+                    <input type="text" id="sponsoredDurationInput2" placeholder="Enter duration..." autocomplete="off">
+                    <div id="warningMsgSponsored2" class="warning-msg">Invalid input!</div>
+                </div>
+
+                <button id="calculateBtnSponsored2">Calculate</button>
+
+                <div class="result-group">
+                    <div class="result-item">
+                        <span>Result: </span>
+                        <span id="sponsorshipResultLabel" class="result-value">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
